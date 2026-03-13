@@ -1,11 +1,11 @@
+require("dotenv").config();
+
 const scanRoutes = require("./routes/scanRoutes");
 const ingredientRoutes = require("./routes/ingredientRoutes");
 const rateLimit = require("express-rate-limit");
 const express = require("express");
 const cors = require("cors");
 const PORT = process.env.PORT || 5000;
-
-require("dotenv").config();
 
 const connectDB = require("./config/db");
 const userRoutes = require("./routes/userRoutes");
